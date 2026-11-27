@@ -1,0 +1,36 @@
+# Napkin Proofs
+
+> A short-form math video channel by Inceptyon Labs LLC. Each video is 45 to 60 seconds of animated mathematics: one surprising result, drawn with exact geometry and checked against a published source before it airs. Tagline: "Proofs too big for the margin, small enough for a napkin."
+
+## Channel facts
+
+- **Format:** 45-60 second animated math shorts
+- **Cadence:** a new proof most nights
+- **Accuracy policy:** every topic is verified against a published source; claims that can't be sourced aren't made
+- **Animation:** rendered from real geometric constructions, not clip-art or stock footage
+- **Publisher:** Inceptyon Labs LLC
+
+## Featured proofs
+
+- **Napoleon's Theorem:** build equilateral triangles on the sides of any triangle; their centers always form an equilateral triangle.
+- **The Wobbly Table:** a square table on uneven ground can always be rotated to stand level.
+- **Morley's Trinity:** the adjacent angle trisectors of any triangle meet in an equilateral triangle.
+- **Ford Circles:** one circle per fraction; two circles are tangent exactly when their fractions are neighbors.
+- **The Party Problem:** among any six people, three are mutual friends or three are mutual strangers.
+
+## Where to watch
+
+- [YouTube](https://youtube.com/@NapkinProofs) (@NapkinProofs)
+- [Instagram](https://instagram.com/napkinproofs) (@napkinproofs)
+- [Facebook](https://facebook.com/1230203483505455)
+- TikTok (@napkinproofs) coming soon
+
+## Pages
+
+- [Home](https://napkinproofs.inceptyon.io/): channel overview and featured proofs
+- [Privacy Policy](https://napkinproofs.inceptyon.io/privacy)
+- [Terms of Service](https://napkinproofs.inceptyon.io/terms)
+
+## Contact
+
+- Publisher: Inceptyon Labs LLC, https://inceptyon.io
